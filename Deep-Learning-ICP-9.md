@@ -14,7 +14,7 @@
 8. Then the next step is to evaluate the accuracy of the data.
 9 the final step is to plot the graph for the loss and accuracy of both training data and validation data. 
 
-Program/ Source Code:
+# Program/ Source Code:
 
 from keras import Sequential
 from keras.datasets import mnist
